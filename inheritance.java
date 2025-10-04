@@ -1,0 +1,11 @@
+public class inheritance {
+    public static void main(String[] args) {
+        AdvCalc obj = new AdvCalc();
+        int r1 = obj.add(5,5);
+        int r2 = obj.sub(10,2);
+        int r3 = obj.multi(5,2);
+        int r4 = obj.div(15,3);
+        
+        System.out.println(r1+" "+r2+" "+r3+" "+r4);
+    }
+}
